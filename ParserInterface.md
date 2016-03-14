@@ -37,7 +37,7 @@ A full overview of the tree can be seen by `tree.dump()`, however, notwithstandi
 
 Any element from the tree can be provided by searching for it:
 
-    elements = tree.searchElements(label = None, element_type=None, value=None, labeledOnly=False)
+    elements = tree.searchElements(label=None, element_type=None, value=None, labeledOnly=False)
 
 The parameters to this method are:
 
