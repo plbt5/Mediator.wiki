@@ -48,3 +48,6 @@ The parameters to this method are:
 
 This method returns a list of elements as `[label("value"), label2("other value")]`, or `None `if not found. 
 
+# The element as tree node
+
+Every element that is being returned, represents a node in the parse tree.  
