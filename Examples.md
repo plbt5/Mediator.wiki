@@ -7,7 +7,7 @@ To translate a class and related value, representing temperature in Centigrades,
     tree = parseQuery(query)
     Tc = tree.searchElement("ns:TempInC")
     if Tc is empty: end
-    var = Tc.getVariable()
+    var = Tc.getSubjectPath()
 
     newValue = EDOAL.entity.transformation(var.value())
     var.update(newValue)
